@@ -52,7 +52,7 @@ template.innerHTML = `
 
                             <button id="menu-mobile">
                                 <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
-                                    <use href="/public/images/svg/svg_icons.svg#ellipsis"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#ellipsis"></use>
                                 </svg>
                             </button>
                         </div>
