@@ -21,7 +21,7 @@ template.innerHTML = `
                 <ul class=" flex flex-col gap-2">
 
                     <li id="menu_item" data-section="index" class="py-1.5 text-gray-500 dark:text-gray-400">
-                        <a href="../index.html" class="flex gap-1 items-center font-MorabbaMedium ">
+                        <a href="/cms-task/index.html" class="flex gap-1 items-center font-MorabbaMedium ">
                             <svg class="size-5 ">
                                 <use href="/cms-task/public/images/svg/svg_icons.svg#overview"></use>
                             </svg>
