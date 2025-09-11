@@ -92,7 +92,7 @@ template.innerHTML = `
 
                                 <!-- Dropdown Start -->
                                 <div id="notification_box"
-                                    class="z-10 transition duration-700 ease-in-out shadow-theme-lg dark:bg-gray-800 absolute -left-[1500px] mt-[17px] flex h-[340px] w-[350px] flex-col rounded-2xl border border-gray-200 dark:border-gray-500 bg-white p-3 sm:w-[361px]  ">
+                                    class="z-10 transition duration-700 ease-in-out shadow-theme-lg dark:bg-gray-800 absolute -left-[1500px] mt-[17px] flex  w-[350px] flex-col rounded-2xl border border-gray-200 dark:border-gray-500 bg-white p-3 sm:w-[361px]  ">
                                     <div
                                         class="mb-3 flex items-center justify-between border-b border-gray-100 pb-3 dark:border-gray-800">
                                         <h5 class="text-lg font-semibold text-gray-800 dark:text-white/90">
