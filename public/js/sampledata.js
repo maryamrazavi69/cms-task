@@ -1,7 +1,7 @@
 //داده های ادمین ثبت نام شده
 const sampleDataUser = [
-    {id:1, name:'مریم رضوی', username:'admin', email:'admin@yahoo.com',phone:'091311111', password:'admin123', rol:'admin', token:'efrt52klmchjs89', image:'/cms-task/public/images/user-02.jpg'},
-    {id:2, name:'علی احمدی', username:'ali', email:'ali@yahoo.com',phone:'091322222', password:'ali123', rol:'user', token:'mvkfdfjidjf4232', image:'/cms-task/public/images/user-03.jpg'}
+    {id:1, name:'مریم رضوی', username:'admin', email:'admin@yahoo.com',phone:'091311111', password:'admin123', rol:'admin', token:'efrt52klmchjs89', image:'/cms-task/public/images/user-03.jpg'},
+    {id:2, name:'علی احمدی', username:'ali', email:'ali@yahoo.com',phone:'091322222', password:'ali123', rol:'user', token:'mvkfdfjidjf4232', image:'/cms-task/public/images/user-02.jpg'}
 ]
 
 
