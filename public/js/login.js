@@ -49,6 +49,7 @@ window.addEventListener('load', event => {
                 //توکن کربر را دخیره کن و وارد صفحه اصلی شو
                 localStorage.setItem("user", JSON.stringify({ token: resultSearchLogin.token }))
                 location.href = "/cms-task/index.html";
+                console.log('ll')
             
             } else {
                
