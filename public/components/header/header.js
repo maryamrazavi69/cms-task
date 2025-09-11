@@ -205,7 +205,7 @@ template.innerHTML = `
                                 </span>
                             </div>
 
-                            <a href="/cms-task/public/profile.html"
+                            <a href="/cms-task/public/userprofile.html"
                                 class="group text-theme-sm flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
                                 <svg class="size-6 ">
                                     <use href="/cms-task/public/images/svg/svg_icons.svg#user"></use>
