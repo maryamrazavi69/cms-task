@@ -178,7 +178,7 @@ template.innerHTML = `
 
                     <!-- User Area -->
                     <div class="relative">
-                        <a class="flex items-center text-gray-700 dark:text-gray-400" href="#">
+                        <div class="flex items-center text-gray-700 dark:text-gray-400" href="#">
                             <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
                                 <img src="" alt="User" class="user_img">
                             </span>
@@ -191,7 +191,7 @@ template.innerHTML = `
                                 </svg>
                             </button>
 
-                        </a>
+                        </div>
 
                         <!-- Dropdown Start -->
                         <div id="user_box-info-mobile"
