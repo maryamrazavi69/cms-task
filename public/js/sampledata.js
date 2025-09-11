@@ -1,35 +1,35 @@
 //داده های ادمین ثبت نام شده
 const sampleDataUser = [
-    {id:1, name:'مریم رضوی', username:'admin', email:'admin@yahoo.com',phone:'091311111', password:'admin123', rol:'admin', token:'efrt52klmchjs89', image:'/public/images/owner.png'},
-    {id:2, name:'علی احمدی', username:'ali', email:'ali@yahoo.com',phone:'091322222', password:'ali123', rol:'user', token:'mvkfdfjidjf4232', image:'/public/images/owner.png'}
+    {id:1, name:'مریم رضوی', username:'admin', email:'admin@yahoo.com',phone:'091311111', password:'admin123', rol:'admin', token:'efrt52klmchjs89', image:'/cms-task/public/images/owner.png'},
+    {id:2, name:'علی احمدی', username:'ali', email:'ali@yahoo.com',phone:'091322222', password:'ali123', rol:'user', token:'mvkfdfjidjf4232', image:'/cms-task/public/images/owner.png'}
 ]
 
 
 //  داده‌های نمونه برای جدول محصولات
 const sampleDataProduct = [
-    { id: "1", name: "خط چشم نمدی لاین اکسپرس کالیستا", number: 10, price: 416000, discount: 5, category: "لوازم آرایشی", image: "/public/images/product/p1.jpg" },
-    { id: "2", name: "کانسیلر جنتل تاچ بلک دایموند مای", number: 5, price: 220000, discount: 7, category: "لوازم آرایشی", image: "/public/images/product/p2.jpg" },
-    { id: "3", name: "سی سی کرم سینره SPF 40", number: 1, price: 390000, discount: 0, category: "لوازم آرایشی", image: "/public/images/product/p3.jpg" },
-    { id: "4", name: "اسپری تثبیت کننده آرایش ژنوبایوتیک", number: 18, price: 565000, discount: 0, category: "لوازم آرایشی", image: "/public/images/product/p4.jpg" },
-    { id: "5", name: "پرایمر صورت پرفکت شون", number: 2, price: 732000, discount: 15, category: "لوازم آرایشی", image: "/public/images/product/p5.jpg" },
+    { id: "1", name: "خط چشم نمدی لاین اکسپرس کالیستا", number: 10, price: 416000, discount: 5, category: "لوازم آرایشی", image: "/cms-task/public/images/product/p1.jpg" },
+    { id: "2", name: "کانسیلر جنتل تاچ بلک دایموند مای", number: 5, price: 220000, discount: 7, category: "لوازم آرایشی", image: "/cms-task/public/images/product/p2.jpg" },
+    { id: "3", name: "سی سی کرم سینره SPF 40", number: 1, price: 390000, discount: 0, category: "لوازم آرایشی", image: "/cms-task/public/images/product/p3.jpg" },
+    { id: "4", name: "اسپری تثبیت کننده آرایش ژنوبایوتیک", number: 18, price: 565000, discount: 0, category: "لوازم آرایشی", image: "/cms-task/public/images/product/p4.jpg" },
+    { id: "5", name: "پرایمر صورت پرفکت شون", number: 2, price: 732000, discount: 15, category: "لوازم آرایشی", image: "/cms-task/public/images/product/p5.jpg" },
 
-    { id: "6", name: "کرم پمپی آبرسان کلاژن کامان مناسب انواع پوست", number: 4, price: 382500, discount: 0, category: "مراقبت پوست", image: "/public/images/product/p6.jpg" },
-    { id: "7", name: "کرم مرطوب کننده تیوپی آرگان کامان", number: 0, price: 106000, discount: 5, category: "مراقبت پوست", image: "/public/images/product/p7.jpg" },
-    { id: "8", name: "لوسیون بدن اپتیمال هیدروسنس نئودرم", number: 2, price: 126600, discount: 8, category: "مراقبت پوست", image: "/public/images/product/p8.jpg" },
-    { id: "9", name: "کرم مرطوب کننده تیوپی کامان مناسب پوست خیلی خشک", number: 5, price: 99500, discount: 6, category: "مراقبت پوست", image: "/public/images/product/p9.jpg" },
-    { id: "10", name: "لوسیون بدن آرگان نئودرم مناسب پوست خیلی خشک", number: 9, price: 10, discount: 140700, category: "مراقبت پوست", image: "/public/images/product/p10.jpg" },
+    { id: "6", name: "کرم پمپی آبرسان کلاژن کامان مناسب انواع پوست", number: 4, price: 382500, discount: 0, category: "مراقبت پوست", image: "/cms-task/public/images/product/p6.jpg" },
+    { id: "7", name: "کرم مرطوب کننده تیوپی آرگان کامان", number: 0, price: 106000, discount: 5, category: "مراقبت پوست", image: "/cms-task/public/images/product/p7.jpg" },
+    { id: "8", name: "لوسیون بدن اپتیمال هیدروسنس نئودرم", number: 2, price: 126600, discount: 8, category: "مراقبت پوست", image: "/cms-task/public/images/product/p8.jpg" },
+    { id: "9", name: "کرم مرطوب کننده تیوپی کامان مناسب پوست خیلی خشک", number: 5, price: 99500, discount: 6, category: "مراقبت پوست", image: "/cms-task/public/images/product/p9.jpg" },
+    { id: "10", name: "لوسیون بدن آرگان نئودرم مناسب پوست خیلی خشک", number: 9, price: 10, discount: 140700, category: "مراقبت پوست", image: "/cms-task/public/images/product/p10.jpg" },
 
-    { id: "11", name: "شامپو ضد ریزش مینوتا سریتا مناسب موهای چرب", number: 1, price: 315000, discount: 15, category: "مراقبت و زیبایی مو", image: "/public/images/product/p11.jpg" },
-    { id: "12", name: "ماسک مو کراتینه سریتا بیوتی", number: 2, price: 125000, discount: 5, category: "مراقبت و زیبایی مو", image: "/public/images/product/p12.jpg" },
-    { id: "13", name: "شامپو روزانه لافارر مخصوص موهای چرب", number: 5, price: 223000, discount: 5, category: "مراقبت و زیبایی مو", image: "/public/images/product/p13.jpg" },
-    { id: "14", name: "اسپری نرم کننده و حالت دهنده مو لافارر", number: 4, price: 135600, discount: 10, category: "مراقبت و زیبایی مو", image: "/public/images/product/p14.jpg" },
-    { id: "15", name: "شامپو ضد شوره فولیکا مخصوص موهای خشک", number: 5, price: 125000, discount: 10, category: "مراقبت و زیبایی مو", image: "/public/images/product/p15.jpg" },
+    { id: "11", name: "شامپو ضد ریزش مینوتا سریتا مناسب موهای چرب", number: 1, price: 315000, discount: 15, category: "مراقبت و زیبایی مو", image: "/cms-task/public/images/product/p11.jpg" },
+    { id: "12", name: "ماسک مو کراتینه سریتا بیوتی", number: 2, price: 125000, discount: 5, category: "مراقبت و زیبایی مو", image: "/cms-task/public/images/product/p12.jpg" },
+    { id: "13", name: "شامپو روزانه لافارر مخصوص موهای چرب", number: 5, price: 223000, discount: 5, category: "مراقبت و زیبایی مو", image: "/cms-task/public/images/product/p13.jpg" },
+    { id: "14", name: "اسپری نرم کننده و حالت دهنده مو لافارر", number: 4, price: 135600, discount: 10, category: "مراقبت و زیبایی مو", image: "/cms-task/public/images/product/p14.jpg" },
+    { id: "15", name: "شامپو ضد شوره فولیکا مخصوص موهای خشک", number: 5, price: 125000, discount: 10, category: "مراقبت و زیبایی مو", image: "/cms-task/public/images/product/p15.jpg" },
 
-    { id: "16", name: "اسپری بدن زنانه شی مدل Clubber", number: 5, price: 144900, discount: 15, category: "عطر و خوشبو کننده", image: "/public/images/product/p16.jpg" },
-    { id: "17", name: "اسپری بدن زنانه مای مدل Betty", number: 4, price: 220000, discount: 10, category: "عطر و خوشبو کننده", image: "/public/images/product/p17.jpg" },
-    { id: "18", name: "اسپری بدن زنانه مای مدل Classy", number: 0, price: 685000, discount: 20, category: "عطر و خوشبو کننده", image: "/public/images/product/p18.jpg" },
-    { id: "19", name: "بادی اسپلش مردانه مای مدل آیسی ویو", number: 8, price: 189000, discount: 10, category: "عطر و خوشبو کننده", image: "/public/images/product/p19.jpg" },
-    { id: "20", name: "بادی اسپلش زنانه اکلیلی مجیک ممنتس مای", number: 20, price: 99000, discount: 5, category: "عطر و خوشبو کننده", image: "/public/images/product/p20.jpg" },
+    { id: "16", name: "اسپری بدن زنانه شی مدل Clubber", number: 5, price: 144900, discount: 15, category: "عطر و خوشبو کننده", image: "/cms-task/public/images/product/p16.jpg" },
+    { id: "17", name: "اسپری بدن زنانه مای مدل Betty", number: 4, price: 220000, discount: 10, category: "عطر و خوشبو کننده", image: "/cms-task/public/images/product/p17.jpg" },
+    { id: "18", name: "اسپری بدن زنانه مای مدل Classy", number: 0, price: 685000, discount: 20, category: "عطر و خوشبو کننده", image: "/cms-task/public/images/product/p18.jpg" },
+    { id: "19", name: "بادی اسپلش مردانه مای مدل آیسی ویو", number: 8, price: 189000, discount: 10, category: "عطر و خوشبو کننده", image: "/cms-task/public/images/product/p19.jpg" },
+    { id: "20", name: "بادی اسپلش زنانه اکلیلی مجیک ممنتس مای", number: 20, price: 99000, discount: 5, category: "عطر و خوشبو کننده", image: "/cms-task/public/images/product/p20.jpg" },
 
 ];
 
