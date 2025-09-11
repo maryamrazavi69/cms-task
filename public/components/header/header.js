@@ -1,5 +1,5 @@
-import { sidebar } from '../../components/sidbar/sidebar.js'
-import { sampleDataUser, sampleDataProduct } from '../../js/sampledata.js'
+import { sidebar } from '/cms-task/public/components/sidbar/sidebar.js'
+import { sampleDataUser, sampleDataProduct } from '/cms-task/public/js/sampledata.js'
 
 const template = document.createElement('template')
 template.innerHTML = `
