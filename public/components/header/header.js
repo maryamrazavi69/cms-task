@@ -4,7 +4,7 @@ import { sampleDataUser, sampleDataProduct } from '../../js/sampledata.js'
 const template = document.createElement('template')
 template.innerHTML = `
 
-      <link rel="stylesheet" href="public/css/output.css">
+      <link rel="stylesheet" href="/public/css/output.css">
             <header id="myheader" class="static h-auto lg:h-[100px] top-0 z-99999 flex  flex-col lg:flex-row border-gray-200 bg-white lg:border-b dark:border-gray-800 dark:bg-gray-900">
                 <div class="flex grow flex-col items-center justify-between lg:flex-row lg:px-6">
 
