@@ -23,7 +23,7 @@ window.addEventListener('load', event => {
     const user = JSON.parse(localStorage.getItem("user"));
     if (user) {
         // اگه لاگین است، بفرستش به صفحه وب سایت
-        location.replace("../index.html");
+        location.replace("/cms-task/index.html");
 
     }
 
@@ -47,7 +47,7 @@ window.addEventListener('load', event => {
             if (resultSearchLogin) {
                 //توکن کربر را دخیره کن و وارد صفحه اصلی شو
                 localStorage.setItem("user", JSON.stringify({ token: resultSearchLogin.token }))
-                location.replace("../index.html");
+                location.replace("/cms-task/index.html");
             
             } else {
                 showSwal("کاربری با این اطلاعات یافت نشد", "error", "تصحیح اطلاعات", () => {
