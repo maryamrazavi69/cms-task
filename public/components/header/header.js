@@ -108,62 +108,8 @@ template.innerHTML = `
                                     </div>
 
                                     <ul id="notification_list" class="custom-scrollbar flex h-auto flex-col overflow-y-auto">
-                                        <li>
-                                            <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
-                                                href="#">
-                                                <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
-                                                    <img src="/cms-task/public/images/user-02.jpg" alt="User"
-                                                        class="overflow-hidden rounded-full">
-                                                    <span
-                                                        class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
-                                                </span>
-
-                                                <span class="block">
-                                                    <span
-                                                        class="text-theme-sm mb-1.5 block text-gray-500 dark:text-gray-400">
-                                                        <span class="font-medium text-gray-800 dark:text-white/90">احسان
-                                                            آقایی</span>
-                                                        درخواست مجوز برای تغییر اپلیکیشن پروژه نگانتر را می‌دهد.
-
-                                                    </span>
-
-                                                    <span
-                                                        class="text-xs flex items-center gap-2 text-gray-500 dark:text-gray-400">
-                                                        <span>پروژه</span>
-                                                        <span class="h-1 w-1 rounded-full bg-gray-400"></span>
-                                                        <span>5 دقیقه قبل</span>
-                                                    </span>
-                                                </span>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
-                                                href="#">
-                                                <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
-                                                    <img src="/cms-task/public/images/user-03.jpg" alt="User"
-                                                        class="overflow-hidden rounded-full">
-                                                    <span
-                                                        class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
-                                                </span>
-
-                                                <span class="block">
-                                                    <span
-                                                        class="text-theme-sm mb-1.5 block text-gray-500 dark:text-gray-400">
-                                                        <span class="font-medium text-gray-800 dark:text-white/90">Alena
-                                                            Franci</span>
-                                                        درخواست مجوز برای تغییر اپلیکیشن پروژه نگانتر را می‌دهد.
-
-                                                    </span>
-
-                                                    <span
-                                                        class="text-xs flex items-center gap-2 text-gray-500 dark:text-gray-400">
-                                                        <span>پروژه</span>
-                                                        <span class="h-1 w-1 rounded-full bg-gray-400"></span>
-                                                        <span>8دقیقه قبل</span>
-                                                    </span>
-                                                </span>
-                                            </a>
-                                        </li>
+                                       
+                                    
                                     </ul>
 
                                     <a href="product.html"
@@ -180,7 +126,7 @@ template.innerHTML = `
                         <div class="relative ">
                             <div class="flex items-center text-gray-700 dark:text-gray-400">
                                 <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
-                                    <img src="/cms-task/public/images/owner.png" alt="User">
+                                    <img src="" alt="User" class="user_img">
                                 </span>
 
                                 <span class="username text-theme-sm mx-1 block font-medium"></span>
@@ -234,7 +180,7 @@ template.innerHTML = `
                     <div class="relative">
                         <a class="flex items-center text-gray-700 dark:text-gray-400" href="#">
                             <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
-                                <img src="/cms-task/public/images/owner.png" alt="User">
+                                <img src="" alt="User" class="user_img">
                             </span>
 
                             <span class="username text-theme-sm mx-1 block font-medium"></span>
@@ -398,7 +344,7 @@ template.innerHTML = `
  
 `;
 
-let header, userName, userEmail
+let header, userName, userEmail, userImg
 
 function showUserInfoHeader(data) {
     //بدست اوردن token دخیره شده در lacalstorage
@@ -413,7 +359,7 @@ function showUserInfoHeader(data) {
         if (userInfo) {
             userName.forEach(user => (user.innerText = userInfo.name))
             userEmail.forEach(user => (user.innerText = userInfo.email))
-
+            userImg.forEach(user => (user.src = userInfo.image))
         }
     }
 }
@@ -434,6 +380,7 @@ class Header extends HTMLElement {
         header = this.shadowRoot.querySelector("#myheader");
         userName = this.shadowRoot.querySelectorAll('.username')
         userEmail = this.shadowRoot.querySelectorAll('.user_email')
+        userImg = this.shadowRoot.querySelectorAll('.user_img')
         const user_btn = this.shadowRoot.querySelector('#user_btn')
         const user_boxInfo = this.shadowRoot.querySelector('#user_box-info')
         const user_btnMobile = this.shadowRoot.querySelector('#user_btn-mobile')
