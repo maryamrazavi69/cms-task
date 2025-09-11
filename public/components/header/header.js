@@ -469,6 +469,7 @@ class Header extends HTMLElement {
 
         }
         //show user info
+          console.log(sampleDataUser);
         showUserInfoHeader(sampleDataUser);
 
 
