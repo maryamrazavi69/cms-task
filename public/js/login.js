@@ -36,7 +36,7 @@ window.addEventListener('load', event => {
     })
 
     login_btn.addEventListener('click', event => {
-
+         event.preventDefault()
         if ((user_nameInput.value.trim().length >= 3) && (user_passwordInput.value.trim().length >= 5)) {
 
             //ایا کاربری با این نام کاربری و پسورد در لیست کاربرن دخیره شده است یا خیر
@@ -48,10 +48,10 @@ window.addEventListener('load', event => {
             if (resultSearchLogin) {
                 //توکن کربر را دخیره کن و وارد صفحه اصلی شو
                 localStorage.setItem("user", JSON.stringify({ token: resultSearchLogin.token }))
-                location.replace("/cms-task/index.html");
+                location.href = "/cms-task/index.html";
             
             } else {
-                event.preventDefault()
+               
                 showSwal("کاربری با این اطلاعات یافت نشد", "error", "تصحیح اطلاعات", () => {
                     user_nameInput.value = '';
                     user_passwordInput.value = '';
