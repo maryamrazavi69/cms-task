@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body class="font-Dana bg-gray-100 dark:bg-gray-700 min-h-screen">
+
+    <!-- Preloader Start  -->
+    <div id="loaded"
+        class=" fixed left-0 top-0 z-999999 flex h-screen w-screen items-center justify-center bg-white dark:bg-black">
+        <div class="h-16 w-16 animate-spin rounded-full border-4 border-solid border-gray-800 border-t-transparent">
+        </div>
+    </div>
+    <!-- Preloader End -->
+
+    <!-- Login Start-->
+    <div class="container flex items-center justify-center min-h-screen">
+        <div
+            class="max-w-[500px] w-full bg-white/90 dark:bg-gray-800 rounded-xl p-4 lg:p-6 border border-gray-200 dark:border-gray-500 mb-6">
+            <span class="text-gray-600 dark:text-gray-50 text-2xl text-center block">ورود به حساب کاربری</span>
+            <span class="text-sm text-center text-gray-600 dark:text-gray-50 block my-2.5">
+                خوشحالیم دوباره میبینیمت دوست عزیز :)
+            </span>
+            <form action="#" class="">
+
+                <div class="relative">
+                    <input type="text" id="user_name"
+                        class="w-full text-gray-500 dark:text-gray-50 bg-white dark:bg-gray-700 border border-[#e6e6e6] p-2.5 my-2 pr-8 rouded-sm text-sm shadow-[0_1px_3px_0_rgba(0,0,0,0.06)]"
+                        placeholder="نام کاربری" />
+                    <svg class="size-5 absolute right-2 top-5 text-gray-600 dark:text-gray-50">
+                        <use href="../public/images/svg/svg_icons.svg#user"></use>
+                    </svg>
+                    <span id="user_name-error" class="text-xs text-red-600 hidden">نام کاربری بیشتر از 3 کاراکتر
+                        است</span>
+                </div>
+
+                <div class="relative">
+                    <input type="password" id="user_password"
+                        class="w-full text-gray-500 dark:text-gray-50 bg-white dark:bg-gray-700 border border-[#e6e6e6] p-2.5 my-2 pr-8 rouded-sm text-sm shadow-[0_1px_3px_0_rgba(0,0,0,0.06)]"
+                        placeholder=" پسورد" />
+                    <svg class="size-5 absolute right-2 top-5 text-gray-600 dark:text-gray-50">
+                        <use href="../public/images/svg/svg_icons.svg#password"></use>
+                    </svg>
+                    <span id="user_password-error" class="text-xs text-red-600 hidden">پسورد بیشتر از 5 کاراکتر
+                        است</span>
+                </div>
+
+                <div id="error" class="hidden">
+                    <span class="text-xs text-red-600">نام کاربری یا رمزعبور اشتباه است.</span>
+                </div>
+
+                <button id="login-btn"
+                    class="w-full border-0 rounded-sm py-3 flex items-center justify-center gap-1 mt-2 bg-blue-900"
+                    type="submit">
+                    <svg class="size-6 text-white">
+                        <use href="../public/images/svg/svg_icons.svg#logout"></use>
+                    </svg>
+                    <span class=" text-white">ورود</span>
+                </button>
+
+                <div class="flex items-center justify-between my-2.5">
+                    <label class="login-form__password-remember flex items-center">
+                        <input type="checkbox" class="login-form__password-checkbox ml-2.5" />
+                        <span class="login-form__password-text text-sm text-[#6c757d]">مرا به خاطر داشته باش</span>
+                    </label>
+                    <label class="login-form__password-forget">
+                        <a href="#" class="login-form__password-forget-link text-sm text-[#6c757d]">رمز عبور را فراموش
+                            کرده
+                            اید؟</a>
+                    </label>
+                </div>
+
+            </form>
+
+
+        </div>
+    </div>
+    <!-- Login End-->
+
+
+    <script src="./js/plugins/SweetAlert1/sweetalert.min.js"></script>
+    <script src="./js/login.js" type="module"></script>
+</body>
+
+</html>

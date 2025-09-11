@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پروفایل کاربر</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body>
+
+    <body class="font-Dana bg-gray-100 dark:bg-gray-700 ">
+
+        <!-- Page Wrapper Start -->
+        <div id="wrapper_page" class="flex overflow-x-hidden ">
+
+            <!-- Sidebar Start -->
+            <aside
+                class="shrink-0 sidebar fixed top-[57px] lg:top-0 right-0 z-9999 flex h-screen w-[290px] flex-col overflow-y-auto border-l border-gray-200 bg-white px-5  lg:static lg:-translate-x-[289px] dark:border-gray-800 dark:bg-gray-900 showSidebar">
+
+                <!-- SIDEBAR HEADER -->
+                <div class="sidebar-header hidden lg:flex items-center gap-2 lg:pt-8 lg:pb-7 justify-between">
+                    <a href="index.html" class="flex gap-1">
+                        <img src="./images/svg/logo-icon.svg" alt="Logo">
+                        <span class="logo text-xl font-MorabbaBold text-gray-900 dark:text-gray-100">
+                            پنل مدیریت
+                        </span>
+                    </a>
+                </div>
+                <!-- SIDEBAR HEADER -->
+
+                <div class="no-scrollbar flex flex-col gap-2 overflow-y-auto duration-300 ease-linear">
+                    <span class="menu-group-title text-lg font-DanaMedium text-gray-300">منو</span>
+                    <ul class=" flex flex-col gap-2">
+
+                        <li id="menu_item" data-section="index" class="py-1.5 text-gray-500 dark:text-gray-400">
+                            <a href="index.html" class="flex gap-1 items-center font-MorabbaMedium ">
+                                <svg class="size-5 ">
+                                    <use href="../public/images/svg/svg_icons.svg#overview"></use>
+                                </svg>
+                                نمای کلی
+                            </a>
+                        </li>
+                        <li id="menu_item" data-section="userprofile" class="py-1.5 text-gray-500 dark:text-gray-400 ">
+                            <a href="userprofile.html" class="flex gap-1 items-center font-MorabbaMedium ">
+                                <svg class="size-5 ">
+                                    <use href="../public/images/svg/svg_icons.svg#user"></use>
+                                </svg>
+                                پروفایل کاربر
+                            </a>
+                        </li>
+                        <li id="menu_item" data-section="product" class="py-1.5 text-gray-500 dark:text-gray-400">
+                            <a href="product.html" class="flex gap-1 items-center font-MorabbaMedium">
+                                <svg class="size-5 ">
+                                    <use href="../public/images/svg/svg_icons.svg#product"></use>
+                                </svg>
+                                محصولات
+                            </a>
+                        </li>
+                        <li id="menu_item" data-section="comment" class="py-1.5 text-gray-500 dark:text-gray-400">
+                            <a href="comment.html" class="flex gap-1 items-center font-MorabbaMedium ">
+                                <svg class="size-5 ">
+                                    <use href="../public/images/svg/svg_icons.svg#comment"></use>
+                                </svg>
+                                کامنت ها
+                            </a>
+                        </li>
+                        <li id="menu_item" data-section="discount" class="py-1.5 text-gray-500 dark:text-gray-400">
+                            <a href="discount.html" class="flex gap-1 items-center font-MorabbaMedium ">
+                                <svg class="size-5 ">
+                                    <use href="../public/images/svg/svg_icons.svg#discount"></use>
+                                </svg>
+                                کدهای تخفیف
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </aside>
+            <!-- Sidebar End -->
+
+            <!-- header And main start -->
+            <div class="grow w-full lg:w-[calc(100% - 290px)] lg:mr-[290px]">
+
+                <header
+                    class="static h-auto lg:h-[100px] top-0 z-99999 flex w-full flex-col lg:flex-row border-gray-200 bg-white lg:border-b dark:border-gray-800 dark:bg-gray-900">
+                    <div class="flex grow flex-col items-center justify-between lg:flex-row lg:px-6">
+
+                        <div
+                            class="flex w-full items-center justify-between gap-2 border-b border-gray-200 px-3 py-3 sm:gap-4 lg:py-4 lg:justify-normal lg:border-b-0 lg:px-0 dark:border-gray-800">
+                            <div class="hidden lg:block ">
+                                <form>
+                                    <div class="relative">
+                                        <span class="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2">
+                                            <svg class="fill-gray-500 dark:fill-gray-400" width="20" height="20"
+                                                viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M3.04175 9.37363C3.04175 5.87693 5.87711 3.04199 9.37508 3.04199C12.8731 3.04199 15.7084 5.87693 15.7084 9.37363C15.7084 12.8703 12.8731 15.7053 9.37508 15.7053C5.87711 15.7053 3.04175 12.8703 3.04175 9.37363ZM9.37508 1.54199C5.04902 1.54199 1.54175 5.04817 1.54175 9.37363C1.54175 13.6991 5.04902 17.2053 9.37508 17.2053C11.2674 17.2053 13.003 16.5344 14.357 15.4176L17.177 18.238C17.4699 18.5309 17.9448 18.5309 18.2377 18.238C18.5306 17.9451 18.5306 17.4703 18.2377 17.1774L15.418 14.3573C16.5365 13.0033 17.2084 11.2669 17.2084 9.37363C17.2084 5.04817 13.7011 1.54199 9.37508 1.54199Z"
+                                                    fill=""></path>
+                                            </svg>
+                                        </span>
+                                        <input id="search-input" type="text" placeholder="Search or type command..."
+                                            class="dark:bg-dark-900 shadow-theme-xs focus:border-brand-300 focus:ring-brand-500/10 dark:focus:border-brand-800 h-11 w-full rounded-lg border border-gray-200 bg-transparent py-2.5 pr-14 pl-12 text-sm text-gray-800 placeholder:text-gray-400 focus:ring-3 focus:outline-hidden lg:w-[430px] dark:border-gray-800 dark:bg-gray-900 dark:bg-white/[0.03] dark:text-white/90 dark:placeholder:text-white/30">
+
+                                        <button id="search-button"
+                                            class="absolute top-1/2 right-2.5 inline-flex -translate-y-1/2 items-center gap-0.5 rounded-lg border border-gray-200 bg-gray-50 px-[7px] py-[4.5px] text-xs -tracking-[0.2px] text-gray-500 dark:border-gray-800 dark:bg-white/[0.03] dark:text-gray-400">
+                                            <span> ⌘ </span>
+                                            <span> K </span>
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="lg:hidden flex grow  items-center justify-between lg:flex-row lg:px-6">
+                                <button id="sidebar_btn" class="cursor-pointer">
+                                    <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                                        <use href="../public/images/svg/svg_icons.svg#bars"></use>
+                                    </svg>
+
+                                    <svg
+                                        class="hidden size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                                        <use href="../public/images/svg/svg_icons.svg#close"></use>
+                                    </svg>
+                                </button>
+
+                                <a href="index.html" class="flex gap-1">
+                                    <img src="./images/svg/logo-icon.svg" alt="Logo">
+                                    <span class="logo text-xl font-MorabbaBold text-gray-900 dark:text-gray-100">
+                                        پنل مدیریت
+                                    </span>
+                                </a>
+
+                                <button id="menu-mobile">
+                                    <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                                        <use href="../public/images/svg/svg_icons.svg#ellipsis"></use>
+                                    </svg>
+                                </button>
+                            </div>
+
+
+                        </div>
+
+                        <div
+                            class="shadow-md w-full items-center justify-between gap-4 px-5 py-4 lg:flex lg:justify-end lg:px-0 lg:shadow-none hidden">
+                            <div class="2xsm:gap-3 flex items-center gap-2">
+
+                                <!-- Dark Mode Toggler -->
+                                <button id="theme_btn"
+                                    class="cursor-pointer hover:text-dark-900 relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white">
+                                    <svg class="size-5 dark:hidden text-gray-700">
+                                        <use href="../public/images/svg/svg_icons.svg#moon"></use>
+                                    </svg>
+
+                                    <svg class="size-5 hidden dark:block">
+                                        <use href="../public/images/svg/svg_icons.svg#sun"></use>
+                                    </svg>
+                                </button>
+                                <!-- Dark Mode Toggler -->
+
+                                <!-- Notification Menu Area -->
+                                <div class="relative">
+                                    <button id="notification_btn"
+                                        class="cursor-pointer hover:text-dark-900 relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white">
+                                        <span
+                                            class="absolute top-0.5 right-0 z-1 h-2 w-2 rounded-full bg-orange-400 flex">
+                                            <span
+                                                class="absolute -z-1 inline-flex h-full w-full animate-ping rounded-full bg-orange-400 opacity-75"></span>
+                                        </span>
+                                        <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                                            <use href="../public/images/svg/svg_icons.svg#notification"></use>
+                                        </svg>
+                                    </button>
+
+                                    <!-- Dropdown Start -->
+                                    <div id="notification_box"
+                                        class="transition duration-700 ease-in-out shadow-theme-lg dark:bg-gray-800 absolute -left-[240px] mt-[17px] flex h-[340px] w-[350px] flex-col rounded-2xl border border-gray-200 bg-white p-3 sm:w-[361px] lg:-left-[550px] dark:border-gray-800 ">
+                                        <div
+                                            class="mb-3 flex items-center justify-between border-b border-gray-100 pb-3 dark:border-gray-800">
+                                            <h5 class="text-lg font-semibold text-gray-800 dark:text-white/90">
+                                                اعلان ها
+                                            </h5>
+
+                                            <button id="notification_close" class="cursor-pointer text-gray-500 dark:text-gray-400">
+                                                <svg class="size-5  ">
+                                                    <use href="../public/images/svg/svg_icons.svg#close"></use>
+                                                </svg>
+                                            </button>
+                                        </div>
+
+                                        <ul class="custom-scrollbar flex h-auto flex-col overflow-y-auto">
+                                            <li>
+                                                <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
+                                                    href="#">
+                                                    <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
+                                                        <img src="./images/user-02.jpg" alt="User"
+                                                            class="overflow-hidden rounded-full">
+                                                        <span
+                                                            class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
+                                                    </span>
+
+                                                    <span class="block">
+                                                        <span
+                                                            class="text-theme-sm mb-1.5 block text-gray-500 dark:text-gray-400">
+                                                            <span
+                                                                class="font-medium text-gray-800 dark:text-white/90">احسان
+                                                                آقایی</span>
+                                                            درخواست مجوز برای تغییر اپلیکیشن پروژه نگانتر را می‌دهد.
+
+                                                        </span>
+
+                                                        <span
+                                                            class="text-xs flex items-center gap-2 text-gray-500 dark:text-gray-400">
+                                                            <span>پروژه</span>
+                                                            <span class="h-1 w-1 rounded-full bg-gray-400"></span>
+                                                            <span>5 دقیقه قبل</span>
+                                                        </span>
+                                                    </span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
+                                                    href="#">
+                                                    <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
+                                                        <img src="./images/user-03.jpg" alt="User"
+                                                            class="overflow-hidden rounded-full">
+                                                        <span
+                                                            class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
+                                                    </span>
+
+                                                    <span class="block">
+                                                        <span
+                                                            class="text-theme-sm mb-1.5 block text-gray-500 dark:text-gray-400">
+                                                            <span
+                                                                class="font-medium text-gray-800 dark:text-white/90">Alena
+                                                                Franci</span>
+                                                            درخواست مجوز برای تغییر اپلیکیشن پروژه نگانتر را می‌دهد.
+
+                                                        </span>
+
+                                                        <span
+                                                            class="text-xs flex items-center gap-2 text-gray-500 dark:text-gray-400">
+                                                            <span>پروژه</span>
+                                                            <span class="h-1 w-1 rounded-full bg-gray-400"></span>
+                                                            <span>8دقیقه قبل</span>
+                                                        </span>
+                                                    </span>
+                                                </a>
+                                            </li>
+                                        </ul>
+
+                                        <a href="#"
+                                            class="text-theme-sm shadow-theme-xs mt-3 flex justify-center rounded-lg border border-gray-300 bg-white p-3 font-medium text-gray-700 hover:bg-gray-50 hover:text-gray-800 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-white/[0.03] dark:hover:text-gray-200">
+                                            مشاهده تمامی اعلان ها
+                                        </a>
+                                    </div>
+                                    <!-- Dropdown End -->
+                                </div>
+                                <!-- Notification Menu Area -->
+                            </div>
+
+                            <!-- User Area -->
+                            <div class="relative">
+                                <div class="flex items-center text-gray-700 dark:text-gray-400" >
+                                    <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
+                                        <img src="./images/owner.png" alt="User">
+                                    </span>
+
+                                    <span class="text-theme-sm mx-1 block font-medium">مریم رضوی </span>
+
+                                    <button id="user_btn" class="cursor-pointer">
+                                        <svg class="size-4 ">
+                                            <use href="../public/images/svg/svg_icons.svg#chevron-down"></use>
+                                        </svg>
+                                    </button>
+
+                                </div>
+
+                                <!-- Dropdown Start -->
+                                <div id="user_box-info"
+                                    class="shadow-theme-lg dark:bg-gray-800 absolute -left-[290px] mt-[17px] flex w-[260px] flex-col rounded-2xl border border-gray-200 bg-white p-3 dark:border-gray-800 transition delay-150 duration-300 ease-in-out">
+                                    <div class=" border-b border-gray-100 pb-1.5">
+                                        <span class="text-theme-sm block font-medium text-gray-700 dark:text-gray-400">
+                                            مریم رضوی
+                                        </span>
+                                        <span class="text-theme-xs mt-0.5 block text-gray-500 dark:text-gray-400">
+                                            maryam@yahoo.com
+                                        </span>
+                                    </div>
+
+                                    <a href="profile.html"
+                                        class="cursor-pointer group text-theme-sm flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
+                                        <svg class="size-6 ">
+                                            <use href="../public/images/svg/svg_icons.svg#user"></use>
+                                        </svg>
+                                        ویرایش پروفایل
+                                    </a>
+                                    <button
+                                        class="cursor-pointer group text-theme-sm mt-3 flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
+
+                                        <svg class="size-6 ">
+                                            <use href="../public/images/svg/svg_icons.svg#logout"></use>
+                                        </svg>
+                                        خروج
+                                    </button>
+                                </div>
+                                <!-- Dropdown End -->
+                            </div>
+                            <!-- User Area -->
+                        </div>
+                    </div>
+
+                    <div id="menu_box-mobile"
+                        class="shadow-theme-md w-full items-center justify-between gap-4 px-5 py-4 lg:justify-end lg:px-0 lg:shadow-none hidden">
+
+                        <!-- User Area -->
+                        <div class="relative">
+                            <a class="flex items-center text-gray-700 dark:text-gray-400" href="#">
+                                <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
+                                    <img src="./images/owner.png" alt="User">
+                                </span>
+
+                                <span class="text-theme-sm mx-1 block font-medium">مریم رضوی </span>
+
+                                <button id="user_btn-mobile">
+                                    <svg class="size-4 ">
+                                        <use href="../public/images/svg/svg_icons.svg#chevron-down"></use>
+                                    </svg>
+                                </button>
+
+                            </a>
+
+                            <!-- Dropdown Start -->
+                            <div id="user_box-info-mobile"
+                                class="shadow-theme-lg dark:bg-gray-800 absolute left-[290px] mt-[17px] flex w-[260px] flex-col rounded-2xl border border-gray-200 bg-white p-3 dark:border-gray-800 ">
+                                <div class=" border-b border-gray-100 pb-1.5">
+                                    <span class="text-theme-sm block font-medium text-gray-700 dark:text-gray-400">
+                                        مریم رضوی
+                                    </span>
+                                    <span class="text-theme-xs mt-0.5 block text-gray-500 dark:text-gray-400">
+                                        maryam@yahoo.com
+                                    </span>
+                                </div>
+
+                                <a href="profile.html"
+                                    class="cursor-pointer group text-theme-sm flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
+                                    <svg class="size-6 ">
+                                        <use href="../public/images/svg/svg_icons.svg#user"></use>
+                                    </svg>
+                                    ویرایش پروفایل
+                                </a>
+                                <button
+                                    class="cursor-pointer group text-theme-sm mt-3 flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
+
+                                    <svg class="size-6 ">
+                                        <use href="../public/images/svg/svg_icons.svg#logout"></use>
+                                    </svg>
+                                    خروج
+                                </button>
+                            </div>
+                            <!-- Dropdown End -->
+                        </div>
+                        <!-- User Area -->
+
+                        <div class="2xsm:gap-3 flex items-center gap-2">
+                            <!-- Dark Mode Toggler -->
+                            <button id="theme_btn-mobile"
+                                class="hover:text-dark-900 relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white">
+                                <svg class="size-5 dark:hidden text-gray-700">
+                                    <use href="../public/images/svg/svg_icons.svg#moon"></use>
+                                </svg>
+
+                                <svg class="size-5 hidden dark:block">
+                                    <use href="../public/images/svg/svg_icons.svg#sun"></use>
+                                </svg>
+                            </button>
+                            <!-- Dark Mode Toggler -->
+
+                            <!-- Notification Menu Area -->
+                            <div class="relative">
+                                <button id="notification_btn-mobile"
+                                    class="hover:text-dark-900 relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white">
+                                    <span class="absolute top-0.5 right-0 z-1 h-2 w-2 rounded-full bg-orange-400 flex">
+                                        <span
+                                            class="absolute -z-1 inline-flex h-full w-full animate-ping rounded-full bg-orange-400 opacity-75"></span>
+                                    </span>
+                                    <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                                        <use href="../public/images/svg/svg_icons.svg#notification"></use>
+                                    </svg>
+                                </button>
+
+                                <!-- Dropdown Start -->
+                                <div id="notification_box-mobile"
+                                    class="transition duration-700 ease-in-out shadow-theme-lg dark:bg-gray-800 absolute -left-[380px] mt-[17px] flex h-[340px] w-[350px] flex-col rounded-2xl border border-gray-200 bg-white p-3 sm:w-[361px] lg:-left-[550px] dark:border-gray-800 ">
+                                    <div
+                                        class="mb-3 flex items-center justify-between border-b border-gray-100 pb-3 dark:border-gray-800">
+                                        <h5 class="text-lg font-semibold text-gray-800 dark:text-white/90">
+                                            اعلان ها
+                                        </h5>
+
+                                        <button id="notification_close-mobile" class="cursor-pointer text-gray-500 dark:text-gray-400">
+                                            <svg class="size-5  ">
+                                                <use href="../public/images/svg/svg_icons.svg#close"></use>
+                                            </svg>
+                                        </button>
+                                    </div>
+
+                                    <ul class="custom-scrollbar flex h-auto flex-col overflow-y-auto">
+                                        <li>
+                                            <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
+                                                href="#">
+                                                <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
+                                                    <img src="./images/user-02.jpg" alt="User"
+                                                        class="overflow-hidden rounded-full">
+                                                    <span
+                                                        class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
+                                                </span>
+
+                                                <span class="block">
+                                                    <span
+                                                        class="text-theme-sm mb-1.5 block text-gray-500 dark:text-gray-400">
+                                                        <span class="font-medium text-gray-800 dark:text-white/90">احسان
+                                                            آقایی</span>
+                                                        درخواست مجوز برای تغییر اپلیکیشن پروژه نگانتر را می‌دهد.
+
+                                                    </span>
+
+                                                    <span
+                                                        class="text-xs flex items-center gap-2 text-gray-500 dark:text-gray-400">
+                                                        <span>پروژه</span>
+                                                        <span class="h-1 w-1 rounded-full bg-gray-400"></span>
+                                                        <span>5 دقیقه قبل</span>
+                                                    </span>
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
+                                                href="#">
+                                                <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
+                                                    <img src="./images/user-03.jpg" alt="User"
+                                                        class="overflow-hidden rounded-full">
+                                                    <span
+                                                        class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
+                                                </span>
+
+                                                <span class="block">
+                                                    <span
+                                                        class="text-theme-sm mb-1.5 block text-gray-500 dark:text-gray-400">
+                                                        <span class="font-medium text-gray-800 dark:text-white/90">Alena
+                                                            Franci</span>
+                                                        درخواست مجوز برای تغییر اپلیکیشن پروژه نگانتر را می‌دهد.
+
+                                                    </span>
+
+                                                    <span
+                                                        class="text-xs flex items-center gap-2 text-gray-500 dark:text-gray-400">
+                                                        <span>پروژه</span>
+                                                        <span class="h-1 w-1 rounded-full bg-gray-400"></span>
+                                                        <span>8دقیقه قبل</span>
+                                                    </span>
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+
+                                    <a href="#"
+                                        class="text-theme-sm shadow-theme-xs mt-3 flex justify-center rounded-lg border border-gray-300 bg-white p-3 font-medium text-gray-700 hover:bg-gray-50 hover:text-gray-800 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-white/[0.03] dark:hover:text-gray-200">
+                                        مشاهده تمامی اعلان ها
+                                    </a>
+                                </div>
+                                <!-- Dropdown End -->
+                            </div>
+                            <!-- Notification Menu Area -->
+                        </div>
+
+
+                    </div>
+                </header>
+
+                <main class="mx-auto max-w-(--breakpoint-2xl) p-4 md:p-6">
+
+                    <div class="mx-auto max-w-(--breakpoint-2xl) p-4 md:p-6">
+                        <!-- Breadcrumb Start -->
+                        <div x-data="{ pageName: `Profile`}">
+                            <div class="flex flex-wrap items-center justify-between gap-3 pb-6">
+                                <h2 class="text-xl font-semibold text-gray-800 dark:text-white/90" x-text="pageName">
+                                    پروفایل</h2>
+                                <nav>
+                                    <ol class="flex items-center justify-center gap-1.5">
+                                        <li class="flex items-center">
+                                            <a class="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400"
+                                                href="index.html">
+                                                خانه
+                                                <svg class="size-4 rotate-90">
+                                                    <use href="../public/images/svg/svg_icons.svg#chevron-down"></use>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li class="text-sm text-gray-800 dark:text-white/90" x-text="pageName">پروفایل
+                                        </li>
+                                    </ol>
+                                </nav>
+                            </div>
+                        </div>
+                        <!-- Breadcrumb End -->
+
+                        <div
+                            class="rounded-2xl border border-gray-200 bg-white p-5 lg:p-6 dark:border-gray-800 dark:bg-white/[0.03]">
+                            <h3 class="mb-5 text-lg font-semibold text-gray-800 lg:mb-7 dark:text-white/90">
+                                پروفایل
+                            </h3>
+
+                            <div class="mb-6 rounded-2xl border border-gray-200 p-5 lg:p-6 dark:border-gray-800">
+                                <div class="flex flex-col gap-5 xl:flex-row xl:items-center xl:justify-between">
+                                    <div class="flex w-full flex-col items-center gap-6 xl:flex-row">
+                                        <div
+                                            class="h-20 w-20 overflow-hidden rounded-full border border-gray-200 dark:border-gray-800">
+                                            <img class="w-full h-fit" src="./images/owner.png" alt="user">
+                                        </div>
+                                        <div class="order-3 xl:order-2">
+                                            <h4
+                                                class="mb-2 text-center inline text-lg font-semibold text-gray-800 xl:text-left dark:text-white/90">
+                                                مریم رضوی
+                                            </h4>
+                                            <div
+                                                class="flex flex-col items-center gap-1  xl:flex-row xl:gap-3 xl:text-left">
+                                                <p class="text-sm text-gray-500 dark:text-gray-400">
+                                                    مدیر تیم...
+                                                </p>
+                                                <div class="hidden h-3.5 w-px bg-gray-300 xl:block dark:bg-gray-400">
+                                                </div>
+                                                <p class="text-sm text-gray-500 dark:text-gray-400">
+                                                    ایران ، اصفهان
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <div class="mb-6 rounded-2xl border border-gray-200 p-5 lg:p-6 dark:border-gray-800">
+                                <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-gray-800 lg:mb-6 dark:text-white/90">
+                                            اطلاعات شخصی
+                                        </h4>
+
+                                        <div class="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-7 2xl:gap-x-32">
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    نام
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    مریم
+                                                </p>
+                                            </div>
+
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    نام خانوادگی
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    رضوی
+                                                </p>
+                                            </div>
+
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    آدرس ایمیل
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    maryam@yahoo.com
+                                                </p>
+                                            </div>
+
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    تلفن
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    09131111111
+                                                </p>
+                                            </div>
+
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    سمت
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    مدیر تیم
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button id="user_edit-info-btn"
+                                        class="cursor-pointer shadow-theme-xs flex w-full items-center justify-center gap-2 rounded-full border border-gray-300 bg-white px-4 py-3 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-gray-800 lg:inline-flex lg:w-auto dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-white/[0.03] dark:hover:text-gray-200">
+                                        <svg class="size-5  dark:text-gray-400">
+                                            <use href="../public/images/svg/svg_icons.svg#pencil"></use>
+                                        </svg>
+                                        ویرایش
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="rounded-2xl border border-gray-200 p-5 lg:p-6 dark:border-gray-800">
+                                <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-gray-800 lg:mb-6 dark:text-white/90">
+                                            آدرس
+                                        </h4>
+
+                                        <div class="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-7 2xl:gap-x-32">
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    کشور
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    ایران
+                                                </p>
+                                            </div>
+
+                                            <div>
+                                                <p class="mb-2 text-xs leading-normal text-gray-500 dark:text-gray-400">
+                                                    شهر
+                                                </p>
+                                                <p class="text-sm font-medium text-gray-800 dark:text-white/90">
+                                                    اصفهان
+                                                </p>
+                                            </div>
+
+
+
+
+                                        </div>
+                                    </div>
+
+                                    <button id="user_edit-address-btn"
+                                        class="cursor-pointer shadow-theme-xs flex w-full items-center justify-center gap-2 rounded-full border border-gray-300 bg-white px-4 py-3 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-gray-800 lg:inline-flex lg:w-auto dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-white/[0.03] dark:hover:text-gray-200">
+                                        <svg class="size-5  dark:text-gray-400">
+                                            <use href="../public/images/svg/svg_icons.svg#pencil"></use>
+                                        </svg>
+                                        ویرایش
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </main>
+            </div>
+            <!-- header And main Finish -->
+
+        </div>
+        <!-- Page Wrapper End -->
+
+        <!-- BEGIN MODAL -->
+        <div id="modal_user-info" class="fixed inset-0 hidden items-center justify-center p-5 overflow-y-auto z-99999 ">
+            <div class="modal-close-btn fixed inset-0 h-full w-full bg-gray-400/50 backdrop-blur-[32px]"></div>
+            <div
+                class="no-scrollbar relative w-full max-w-[700px] overflow-y-auto rounded-3xl bg-white p-4 dark:bg-gray-900 lg:p-11">
+
+                <!-- close btn -->
+                <button id="modal_user_info-close-btn"
+                    class="cursor-pointer transition-color absolute left-5 top-5 z-999 flex h-11 w-11 items-center justify-center rounded-full bg-gray-100 text-gray-400 hover:bg-gray-200 hover:text-gray-600  dark:bg-white/[0.05] dark:text-gray-400 dark:hover:bg-white/[0.07] dark:hover:text-gray-300">
+                    <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                        <use href="../public/images/svg/svg_icons.svg#close"></use>
+                    </svg>
+                </button>
+
+                <div class="px-2 ">
+                    <h4 class="mb-2 text-2xl font-semibold text-gray-800 dark:text-white/90">
+                        ویرایش اطلاعات شخصی
+                    </h4>
+                    <p class="mb-6 text-sm text-gray-500 dark:text-gray-400 lg:mb-7">
+                        جزئیات خود را به‌روزرسانی کنید تا پروفایل شما همیشه به‌روز باشد.
+                    </p>
+                </div>
+
+
+                <form class="flex flex-col">
+                    <div class="custom-scrollbar h-[450px] overflow-y-auto px-2">
+
+                        <div class="mt-7">
+                            <h5 class="mb-5 text-lg font-medium text-gray-800 dark:text-white/90 lg:mb-6">
+                                اطلاعات شخصی
+                            </h5>
+
+                            <div class="grid grid-cols-1 gap-x-6 gap-y-5 lg:grid-cols-2">
+                                <div class="col-span-2 lg:col-span-1">
+                                    <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                        نام
+                                    </label>
+                                    <input type="text" value="مریم"
+                                        class="dark:bg-dark-900 h-11 w-full rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                                </div>
+
+                                <div class="col-span-2 lg:col-span-1">
+                                    <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                        نام خانوادگی
+                                    </label>
+                                    <input type="text" value="رضوی"
+                                        class="dark:bg-dark-900 h-11 w-full appearance-none rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                                </div>
+
+                                <div class="col-span-2 lg:col-span-1">
+                                    <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                        ایمیل
+                                    </label>
+                                    <input type="text" value="maryam@pimjo.com"
+                                        class="dark:bg-dark-900 h-11 w-full appearance-none rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                                </div>
+
+                                <div class="col-span-2 lg:col-span-1">
+                                    <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                        تلفن
+                                    </label>
+                                    <input type="text" value="+09131111111"
+                                        class="dark:bg-dark-900 h-11 w-full appearance-none rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                                </div>
+
+                                <div class="col-span-2">
+                                    <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                        سمت
+                                    </label>
+                                    <input type="text" value="مدیر تیم"
+                                        class="dark:bg-dark-900 h-11 w-full appearance-none rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 px-2 mt-6 lg:justify-end">
+                        <button type="button"
+                            class="cursor-pointer flex w-full justify-center rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-white/[0.03] sm:w-auto">
+                            ذخیره تغییرات
+                        </button>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div id="modal_user-address"
+            class="fixed inset-0 hidden items-center justify-center p-5 overflow-y-auto z-99999">
+            <div class="modal-close-btn fixed inset-0 h-full w-full bg-gray-400/50 backdrop-blur-[32px]"></div>
+            <div
+                class="no-scrollbar relative flex w-full max-w-[700px] flex-col overflow-y-auto rounded-3xl bg-white p-6 dark:bg-gray-900 lg:p-11">
+                <!-- close btn -->
+                <button id="modal_user_address-close-btn"
+                    class="cursor-pointer transition-color absolute left-5 top-5 z-999 flex h-11 w-11 items-center justify-center rounded-full bg-gray-100 text-gray-400 hover:bg-gray-200 hover:text-gray-600  dark:bg-white/[0.05] dark:text-gray-400 dark:hover:bg-white/[0.07] dark:hover:text-gray-300">
+                    <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
+                        <use href="../public/images/svg/svg_icons.svg#close"></use>
+                    </svg>
+                </button>
+
+                <div class="px-2 pr-14">
+                    <h4 class="mb-2 text-2xl font-semibold text-gray-800 dark:text-white/90">
+                        ویرایش آدرس
+                    </h4>
+                    <p class="mb-6 text-sm text-gray-500 dark:text-gray-400 lg:mb-7">
+                        جزئیات خود را به‌روزرسانی کنید تا پروفایل شما همیشه به‌روز باشد.
+                    </p>
+                </div>
+                <form class="flex flex-col">
+                    <div class="px-2 overflow-y-auto custom-scrollbar">
+                        <div class="grid grid-cols-1 gap-x-6 gap-y-5 lg:grid-cols-2">
+                            <div>
+                                <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                    کشور
+                                </label>
+                                <input type="text" value="ایران"
+                                    class="dark:bg-dark-900 h-11 w-full appearance-none rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                            </div>
+
+                            <div>
+                                <label class="mb-1.5 block text-sm font-medium text-gray-700 dark:text-gray-400">
+                                    شهر
+                                </label>
+                                <input type="text" value="اصفهان"
+                                    class="dark:bg-dark-900 h-11 w-full appearance-none rounded-lg border border-gray-300 bg-transparent bg-none px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs placeholder:text-gray-400 focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:focus:border-brand-800">
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 lg:justify-end">
+                        <button type="button"
+                            class="cursor-pointer flex w-full justify-center rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-white/[0.03] sm:w-auto">
+                            ذخیره تغییرات
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <script src="./js/shared.js" type="module"></script>
+        <script src="./js/userprofile.js" type="module"></script>
+    </body>
+
+</body>
+
+</html>
