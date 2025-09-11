@@ -35,11 +35,11 @@ template.innerHTML = `
                         <div class="lg:hidden flex grow  items-center justify-between lg:flex-row lg:px-6">
                             <button id="sidebar_btn">
                                 <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
-                                    <use href="/public/images/svg/svg_icons.svg#bars"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#bars"></use>
                                 </svg>
 
                                 <svg class="hidden size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
-                                    <use href="/public/images/svg/svg_icons.svg#close"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#close"></use>
                                 </svg>
                             </button>
 
@@ -86,7 +86,7 @@ template.innerHTML = `
                                             class="absolute -z-1 inline-flex h-full w-full animate-ping rounded-full bg-orange-400 opacity-75"></span>
                                     </span>
                                     <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
-                                        <use href="/public/images/svg/svg_icons.svg#notification"></use>
+                                        <use href="/cms-task/public/images/svg/svg_icons.svg#notification"></use>
                                     </svg>
                                 </button>
 
@@ -102,7 +102,7 @@ template.innerHTML = `
                                         <button id="notification_close"
                                             class="cursor-pointer text-gray-500 dark:text-gray-400">
                                             <svg class="size-5  ">
-                                                <use href="/public/images/svg/svg_icons.svg#close"></use>
+                                                <use href="/cms-task/public/images/svg/svg_icons.svg#close"></use>
                                             </svg>
                                         </button>
                                     </div>
@@ -112,7 +112,7 @@ template.innerHTML = `
                                             <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
                                                 href="#">
                                                 <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
-                                                    <img src="/public/images/user-02.jpg" alt="User"
+                                                    <img src="/cms-task/public/images/user-02.jpg" alt="User"
                                                         class="overflow-hidden rounded-full">
                                                     <span
                                                         class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -140,7 +140,7 @@ template.innerHTML = `
                                             <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
                                                 href="#">
                                                 <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
-                                                    <img src="/public/images/user-03.jpg" alt="User"
+                                                    <img src="/cms-task/public/images/user-03.jpg" alt="User"
                                                         class="overflow-hidden rounded-full">
                                                     <span
                                                         class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -180,14 +180,14 @@ template.innerHTML = `
                         <div class="relative ">
                             <div class="flex items-center text-gray-700 dark:text-gray-400">
                                 <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
-                                    <img src="/public/images/owner.png" alt="User">
+                                    <img src="/cms-task/public/images/owner.png" alt="User">
                                 </span>
 
                                 <span class="username text-theme-sm mx-1 block font-medium"></span>
 
                                 <button id="user_btn" class="cursor-pointer">
                                     <svg class="size-4 ">
-                                        <use href="/public/images/svg/svg_icons.svg#chevron-down"></use>
+                                        <use href="/cms-task/public/images/svg/svg_icons.svg#chevron-down"></use>
                                     </svg>
                                 </button>
 
@@ -205,10 +205,10 @@ template.innerHTML = `
                                     </span>
                                 </div>
 
-                                <a href="../../public/userprofile.html"
+                                <a href="/cms-task/public/userprofile.html"
                                     class="group text-theme-sm flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
                                     <svg class="size-6 ">
-                                        <use href="/public/images/svg/svg_icons.svg#user"></use>
+                                        <use href="/cms-task/public/images/svg/svg_icons.svg#user"></use>
                                     </svg>
                                     ویرایش پروفایل
                                 </a>
@@ -216,7 +216,7 @@ template.innerHTML = `
                                     class="group text-theme-sm mt-3 flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
 
                                     <svg class="size-6 ">
-                                        <use href="/public/images/svg/svg_icons.svg#logout"></use>
+                                        <use href="/cms-task/public/images/svg/svg_icons.svg#logout"></use>
                                     </svg>
                                     خروج
                                 </button>
@@ -234,14 +234,14 @@ template.innerHTML = `
                     <div class="relative">
                         <a class="flex items-center text-gray-700 dark:text-gray-400" href="#">
                             <span class="mr-3 h-11 w-11 overflow-hidden rounded-full">
-                                <img src="/public/images/owner.png" alt="User">
+                                <img src="/cms-task/public/images/owner.png" alt="User">
                             </span>
 
                             <span class="username text-theme-sm mx-1 block font-medium"></span>
 
                             <button id="user_btn-mobile">
                                 <svg class="size-4 ">
-                                    <use href="/public/images/svg/svg_icons.svg#chevron-down"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#chevron-down"></use>
                                 </svg>
                             </button>
 
@@ -262,7 +262,7 @@ template.innerHTML = `
                             <a href="profile.html"
                                 class="group text-theme-sm flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
                                 <svg class="size-6 ">
-                                    <use href="/public/images/svg/svg_icons.svg#user"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#user"></use>
                                 </svg>
                                 ویرایش پروفایل
                             </a>
@@ -270,7 +270,7 @@ template.innerHTML = `
                                 class="group text-theme-sm mt-3 flex items-center gap-3 rounded-lg px-3 py-2 font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-gray-300">
 
                                 <svg class="size-6 ">
-                                    <use href="/public/images/svg/svg_icons.svg#logout"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#logout"></use>
                                 </svg>
                                 خروج
                             </button>
@@ -284,11 +284,11 @@ template.innerHTML = `
                         <button id="theme_btn-mobile"
                             class="hover:text-dark-900 relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white">
                             <svg class="size-5 dark:hidden text-gray-700">
-                                <use href="/public/images/svg/svg_icons.svg#moon"></use>
+                                <use href="/cms-task/public/images/svg/svg_icons.svg#moon"></use>
                             </svg>
 
                             <svg class="size-5 hidden dark:block">
-                                <use href="/public/images/svg/svg_icons.svg#sun"></use>
+                                <use href="/cms-task/public/images/svg/svg_icons.svg#sun"></use>
                             </svg>
                         </button>
                         <!-- Dark Mode Toggler -->
@@ -302,7 +302,7 @@ template.innerHTML = `
                                         class="absolute -z-1 inline-flex h-full w-full animate-ping rounded-full bg-orange-400 opacity-75"></span>
                                 </span>
                                 <svg class="size-5 text-gray-800 dark:text-gray-400 dark:hover:text-gray-100">
-                                    <use href="/public/images/svg/svg_icons.svg#notification"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#notification"></use>
                                 </svg>
                             </button>
 
@@ -317,7 +317,7 @@ template.innerHTML = `
 
                                     <button id="notification_close-mobile" class="text-gray-500 dark:text-gray-400">
                                         <svg class="size-5  ">
-                                            <use href="/public/images/svg/svg_icons.svg#close"></use>
+                                            <use href="/cms-task/public/images/svg/svg_icons.svg#close"></use>
                                         </svg>
                                     </button>
                                 </div>
@@ -327,7 +327,7 @@ template.innerHTML = `
                                         <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
                                             href="#">
                                             <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
-                                                <img src="/public/images/user-02.jpg" alt="User"
+                                                <img src="/cms-task/public/images/user-02.jpg" alt="User"
                                                     class="overflow-hidden rounded-full">
                                                 <span
                                                     class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -355,7 +355,7 @@ template.innerHTML = `
                                         <a class="flex gap-3 rounded-lg border-b border-gray-100 p-3 px-4.5 py-3 hover:bg-gray-100 dark:border-gray-800 dark:hover:bg-white/5"
                                             href="#">
                                             <span class="relative z-1 block h-10 w-full max-w-10 rounded-full">
-                                                <img src="/public/images/user-03.jpg" alt="User"
+                                                <img src="/cms-task/public/images/user-03.jpg" alt="User"
                                                     class="overflow-hidden rounded-full">
                                                 <span
                                                     class="bg-green-500 absolute right-0 bottom-0 z-10 h-2.5 w-full max-w-2.5 rounded-full border-[1.5px] border-white dark:border-gray-900"></span>
@@ -465,7 +465,7 @@ class Header extends HTMLElement {
         const user = JSON.parse(localStorage.getItem("user"));
         if (!user || !user.token) {
             // اگه لاگین نیست، بفرستش به صفحه ورود
-            location.replace("../../public/login.html");
+            location.replace("/cms-task/public/login.html");
 
         }
         //show user info
@@ -565,7 +565,7 @@ class Header extends HTMLElement {
     //logout
     logout() {
         localStorage.removeItem("user"); // فقط یوزر رو پاک کن
-        location.replace("../../public/login.html");
+        location.replace("/cms-task/public/login.html");
 
     }
 
