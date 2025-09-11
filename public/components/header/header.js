@@ -44,7 +44,7 @@ template.innerHTML = `
                             </button>
 
                             <a href="index.html" class="flex gap-1">
-                                <img src="/public/images/svg/logo-icon.svg" alt="Logo">
+                                <img src="/cms-task/public/images/svg/logo-icon.svg" alt="Logo">
                                 <span class="logo text-xl font-MorabbaBold text-gray-900 dark:text-gray-100">
                                     پنل مدیریت
                                 </span>
@@ -68,11 +68,11 @@ template.innerHTML = `
                             <button id="theme_btn"
                                 class="cursor-pointer hover:text-dark-900 relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white">
                                 <svg class="size-5 dark:hidden text-gray-700">
-                                    <use href="/public/images/svg/svg_icons.svg#moon"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#moon"></use>
                                 </svg>
 
                                 <svg class="size-5 hidden dark:block">
-                                    <use href="/public/images/svg/svg_icons.svg#sun"></use>
+                                    <use href="/cms-task/public/images/svg/svg_icons.svg#sun"></use>
                                 </svg>
                             </button>
                             <!-- Dark Mode Toggler -->
