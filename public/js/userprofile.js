@@ -82,7 +82,7 @@ window.addEventListener('load', event => {
 
     user_infoBtn.addEventListener('click', event => {
 
-        if ((nameInput.value.trim() >= 3) && (usernameInput.value.trim() >= 5) && validateEmail(emailInput.value.trim()) && validateIranPhone(phoneInput.value.trim())) {
+        if ((nameInput.value.trim().length  >= 3) && (usernameInput.value.trim().length  >= 5) && validateEmail(emailInput.value.trim()) && validateIranPhone(phoneInput.value.trim())) {
             user_info_error.classList.add('hidden')
                     DataUser = DataUser.map(item =>
             item.id === userInfo.id
