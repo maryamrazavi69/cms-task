@@ -5,7 +5,8 @@ import { showUserInfoHeader } from './../components/header/header.js'
 window.addEventListener('load', event => {
     const loaded = document.querySelector('#loaded')
     const name_title = document.querySelector('#name_title')
-    const rol_title = document.querySelector('#rol_title')
+    const rol_title = document.querySelector('#rol_title') 
+    const img_title = document.querySelector('#img_title')
     const name = document.querySelector('#name')
     const username = document.querySelector('#username')
     const email = document.querySelector('#email')
@@ -34,6 +35,7 @@ window.addEventListener('load', event => {
         if (userInfo) {
             name_title.innerHTML = userInfo.name
             rol_title.innerHTML = userInfo.rol === 'admin' ? 'مدیر تیم...' : ''
+            img_title.src = userInfo.image
             name.innerHTML = userInfo.name
             username.innerHTML = userInfo.username
             email.innerHTML = userInfo.email
