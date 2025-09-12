@@ -11,9 +11,9 @@ ___
 - تمرین توسعه رابط کاربری با چالش‌های واقعی
 ___
 # تکنولوژی ها 
-HTML5
-CSS3 (Tailwind / Custom CSS)
-Vanilla JavaScript
+- HTML5
+- CSS3 (Tailwind / Custom CSS)
+- Vanilla JavaScript
 
   
 
