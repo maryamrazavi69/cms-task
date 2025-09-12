@@ -3,7 +3,7 @@
 ___
 # لینک مشاهده آنلاین
 برای ورود به پنل مدیریت از username:admin and password:admin123 استفاده کنید تا شما به عنوان مدیر شناخته شوید و اجازه ورود بهتان داده شود            
-[پنل مدیریت](https://maryamrazavi69.github.io/cms-task/)
+[مشاهده آنلاین پنل مدیریت](https://maryamrazavi69.github.io/cms-task/)
 ___
 # هدف این مخزن
 - تقویت مهارت‌های HTML, CSS, JS
