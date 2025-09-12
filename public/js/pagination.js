@@ -225,36 +225,36 @@ async function renderTableProduct(dataTable, currentpage, rowsperpage) {
             <tr class="border-b border-gray-100 dark:border-gray-800">
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${index + 1}
                                                         </p>
                                                     </td>
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.name}
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.number}
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.price.toLocaleString()}
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                            ${item.discount}%
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.category}
                                                         </p>
                                                     </td>
@@ -316,30 +316,30 @@ function renderTableComment(dataTable, currentpage, rowsperpage) {
             <tr class="border-b border-gray-100 dark:border-gray-800">
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${index + 1}
                                                         </p>
                                                     </td>
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.sender}
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.aboutproduct}
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.body}
                                                         </p>
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                            ${item.data.slice(0, 10)}
                                                         </p>
                                                     </td>
@@ -358,7 +358,7 @@ function renderTableComment(dataTable, currentpage, rowsperpage) {
                                                     </td>
 
                                                     <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.answer === ''
                 ?
                 `<p onclick="answercomment('${item.id}')" class="bg-green-100 text-center text-xs text-green-600 dark:bg-green-500/15 dark:text-green-500 inline-block rounded-sm px-4 py-3 max-w-14 w-full">
@@ -371,7 +371,7 @@ function renderTableComment(dataTable, currentpage, rowsperpage) {
                                                     </td>
 
                                                      <td class="px-5 py-4 sm:px-6">
-                                                        <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                        <p class="text-gray-500 text-sm dark:text-gray-400">
                                                             ${item.status === 1 ? 'تایید شده' : 'تایید نشده'}
                                                         </p>
                                                     </td>
@@ -433,30 +433,30 @@ async function renderTableDiscount(dataTable, currentpage, rowsperpage) {
                 <tr class="border-b border-gray-100 dark:border-gray-800">
     
                                                         <td class="px-5 py-4 sm:px-6">
-                                                            <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                            <p class="text-gray-500 text-sm dark:text-gray-400">
                                                                 ${index + 1}
                                                             </p>
                                                         </td>
                                                         <td class="px-5 py-4 sm:px-6">
-                                                            <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                            <p class="text-gray-500 text-sm dark:text-gray-400">
                                                                 ${item.code}
                                                             </p>
                                                         </td>
     
                                                         <td class="px-5 py-4 sm:px-6">
-                                                            <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                            <p class="text-gray-500 text-sm dark:text-gray-400">
                                                                 ${item.percent}
                                                             </p>
                                                         </td>
     
                                                         <td class="px-5 py-4 sm:px-6">
-                                                            <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                            <p class="text-gray-500 text-sm dark:text-gray-400">
                                                                 ${item.datastart}
                                                             </p>
                                                         </td>
     
                                                         <td class="px-5 py-4 sm:px-6">
-                                                            <p class="text-gray-500 text-theme-sm dark:text-gray-400">
+                                                            <p class="text-gray-500 text-sm dark:text-gray-400">
                                                                ${item.dataend}
                                                             </p>
                                                         </td>
